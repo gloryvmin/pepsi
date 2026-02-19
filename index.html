@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pepsi Fan Check 🥤</title>
+<style>
+body {
+  background: linear-gradient(135deg, #005CBF, #00A8FF);
+  font-family: Arial;
+  color: white;
+  text-align: center;
+  padding-top: 60px;
+}
+.container {
+  background: rgba(0,0,0,0.2);
+  padding: 30px;
+  border-radius: 15px;
+  display: inline-block;
+}
+button {
+  background: white;
+  color: #005CBF;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>🥤 Pepsi Fan Check</h2>
+
+  <p>Choose your Pepsi vibe:</p>
+  <select id="pepsi">
+    <option>Classic</option>
+    <option>Diet</option>
+    <option>Zero Sugar</option>
+    <option>Cherry</option>
+  </select>
+
+  <p>Pick your party snack:</p>
+  <select id="snack">
+    <option>Popcorn</option>
+    <option>Pizza</option>
+    <option>Chips</option>
+    <option>Burgers</option>
+  </select>
+
+  <br>
+  <button onclick="submitFun()">Submit</button>
+</div>
+
+<script>
+function submitFun() {
+  alert("🎉 Pepsi vibes confirmed! Enjoy your surprise 💜");
+  window.location.href = "https://open.spotify.com/prerelease/1DcxHW214MCDxXju71RbvX?si=24f46526e8dd492f";
+}
+</script>
+
+</body>
+</html>
